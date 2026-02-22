@@ -1,0 +1,19 @@
+# Audio data (too large for GitHub)
+audioset_data/
+voice_data/
+voice_data_hf/
+voice_data_yt/
+ESC-50-master/
+nsynth-test/
+
+# Compressed archives
+*.zip
+*.tar.gz
+*.irx69
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
